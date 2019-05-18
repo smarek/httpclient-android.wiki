@@ -1,4 +1,5 @@
-# repositories {
+```
+repositories {
     mavenCentral()
 }
 
@@ -8,3 +9,4 @@ dependencies {
     // other versions and documentation can be found here: https://github.com/smarek/httpclient-android/releases
     compile group: 'cz.msebera.android' , name: 'httpclient' , version: '4.4.1.2'
 }
+```
