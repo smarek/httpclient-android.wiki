@@ -1,4 +1,4 @@
-## HttpClient for Android
+## HttpClient for Android
 
 This project represents an effort to provide an implementation of Apache HttpClient, which can be deployed on Google Android in parallel to the outdated version shipped with the platform while, due to alternative package name of this library, it's not using any of Android provided outdated classes, and project does support Android API 23+ where `org.apache.http` classes have been removed completely.
 
@@ -29,7 +29,8 @@ repositories {
 dependencies {
     // Latest version of 4.3 API is 4.3.6.1
     // Latest version of 4.4 API is 4.4.1.2
+    // Latest version of 4.5 API is 4.5.8
     // other versions and documentation can be found here: https://github.com/smarek/httpclient-android/releases
-    compile group: 'cz.msebera.android' , name: 'httpclient' , version: '4.4.1.2'
+    compile group: 'cz.msebera.android' , name: 'httpclient' , version: '4.5.8'
 }
 ```
