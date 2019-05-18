@@ -1,1 +1,1 @@
-* mi![Imagen](https://youtu.be/addme/zGJYjRDz7lSCVO36xRTDesDPJ8sCWw)
+&copy; 2015-2019 Marek Sebera <marek.sebera@gmail.com>
